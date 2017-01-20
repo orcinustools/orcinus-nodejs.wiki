@@ -1,7 +1,7 @@
 
 ## Create Services
 ```bash
-$ orcinus create app.yml
+$ orcinus create -f app.yml
 Service web2 created
 2cct8xzckyfwkmhlfprxy8tj3
 
@@ -11,7 +11,7 @@ Service web1 created
 
 ## List all Services
 ```bash
-$ orcinus ls app.yml
+$ orcinus ls -f app.yml
 2cct8xzckyfw  web2  0/1       nginx  
 
 50a7ftc5f1jj  web1  3/3       aksaramaya/docker-http-server
@@ -19,12 +19,12 @@ $ orcinus ls app.yml
 
 ## List Process
 ```bash
-$ orcinus ps app.yml
+$ orcinus ps -f app.yml
 ```
 
 ## Remove Services
 ```bash
-$ orcinus rm app.yml
+$ orcinus rm -f app.yml
 ```
 
 ## Scaling Service
@@ -34,10 +34,10 @@ $ orcinus scale web1=5
 
 ## Rolling Update
 ```bash
-$ orcinus update app.yml
+$ orcinus update -f app.yml
 ```
 
 ## Inspect all service
 ```bash
-$ orcinus inspect app.yml
+$ orcinus inspect -f app.yml
 ```
