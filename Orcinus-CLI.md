@@ -1,5 +1,15 @@
-
 ## Create Services
+Create services using default orcinus compose file `orcinus.yml`.
+```bash
+$ orcinus create
+Service web2 created
+2cct8xzckyfwkmhlfprxy8tj3
+
+Service web1 created
+50a7ftc5f1jjvsz09h1bwt487
+```
+
+Create services using custom orcinus compose file (i.e., `app.yml`)
 ```bash
 $ orcinus create -f app.yml
 Service web2 created
