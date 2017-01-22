@@ -1,5 +1,5 @@
 ## Create Services
-Create services using default orcinus compose file `orcinus.yml`.
+Create services using default orcinus file `orcinus.yml`.
 ```bash
 $ orcinus create
 Service web2 created
@@ -9,7 +9,7 @@ Service web1 created
 50a7ftc5f1jjvsz09h1bwt487
 ```
 
-Create services using custom orcinus compose file (i.e., `app.yml`)
+Create services using custom orcinus file (i.e., `app.yml`)
 ```bash
 $ orcinus create -f app.yml
 Service web2 created
@@ -33,8 +33,21 @@ $ orcinus ps -f app.yml
 ```
 
 ## Remove Services
+
+Remove all services which are created using default orcinus file `orcinus.yml`
+```bash
+$ orcinus rm
+delete :web1
+
+delete :web2
+```
+
+Remove all service which are created using custom orcinus file (i.e., `app.yml`)
 ```bash
 $ orcinus rm -f app.yml
+delete :web1
+
+delete :web2
 ```
 
 ## Scaling Service
