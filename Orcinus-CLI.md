@@ -42,7 +42,7 @@ delete :web1
 delete :web2
 ```
 
-Remove all service which are created using custom orcinus file (i.e., `app.yml`)
+Remove all services which are created using custom orcinus file (i.e., `app.yml`)
 ```bash
 $ orcinus rm -f app.yml
 delete :web1
@@ -51,11 +51,24 @@ delete :web2
 ```
 
 ## Scaling Service
+
+Scaling service using `scale` command enables you to scale replicated service either
+up or down to the desired number of replicas. To stop replicas of a service
+while keeping the service active in the swarm, you can scale to 0.
+
+command:
 ```bash
-$ orcinus scale web1=5
+$ orcinus scale [service_name=num_scale]
+```
+Example: Scaling  `webapp` service to 5 replicas.
+
+```bash
+$ orcinus scale webapp=5
+webapp scaled to 5
 ```
 
 ## Rolling Update
+
 ```bash
 $ orcinus update -f app.yml
 ```
